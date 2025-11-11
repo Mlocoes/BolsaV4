@@ -26,8 +26,8 @@ export function Login({ onLogin }: Props) {
     <div className="h-full grid place-items-center">
       <form className="border p-6 rounded w-80 space-y-3" onSubmit={submit}>
         <h1 className="text-xl font-semibold">Login</h1>
-        <input className="border rounded p-2 w-full" placeholder="Email" value={email} onChange={e => setEmail(e.target.value)} />
-        <input className="border rounded p-2 w-full" placeholder="Password" type="password" value={password} onChange={e => setPassword(e.target.value)} />
+        <input className="border rounded p-2 w-full" placeholder="Email" type="email" autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} />
+        <input className="border rounded p-2 w-full" placeholder="Password" type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} />
         {error && <div className="text-red-600 text-sm">{error}</div>}
         <button className="bg-blue-600 text-white rounded px-4 py-2 w-full" type="submit">Entrar</button>
       </form>

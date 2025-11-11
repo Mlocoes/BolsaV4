@@ -9,7 +9,7 @@ from .routes.assets import router as assets_router
 from .routes.portfolios import router as portfolios_router
 from .routes.operations import router as operations_router
 from .routes.results import router as results_router
-from .routes.import import router as import_router
+from .routes.data_import import router as import_router
 from .core.rate_limit import limiter
 from .core.security_headers import SecurityHeadersMiddleware
 
