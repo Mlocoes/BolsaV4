@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Node
+node_modules/
+.eslintcache
+
+# Env files
+.env
+
+# Alembic
+alembic/versions/*.pyc
+
+# Vite build
+frontend/dist/
+
+# Docker
+*.log
